@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Aprenda a fazer Reels de humor que prendem atenção com estrutura e edição simples no celular.">
+    <meta name="theme-color" content="#4c1d95">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seusite.com/">
+    <meta property="og:title" content="Reels de Humor no Celular">
+    <meta property="og:description" content="Descubra a estrutura simples para criar Reels de humor que viralizam.">
+    <meta property="og:image" content="https://i.ibb.co/LhpR8KW7/Leandro.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://seusite.com/">
+    <meta property="twitter:title" content="Reels de Humor no Celular">
+    <meta property="twitter:description"
+        content="Descubra a estrutura simples para criar Reels de humor que viralizam.">
+    <meta property="twitter:image" content="https://i.ibb.co/LhpR8KW7/Leandro.jpg">
+
+    <title>Reels de Humor no Celular - Método Prático</title>
+
+    <style>
+        :root {
+            --bg-color: #050505;
+            --card-bg: #121212;
+            --text-primary: #ffffff;
+            --text-secondary: #a3a3a3;
+            --accent-purple: #8b5cf6;
+            --accent-glow: rgba(139, 92, 246, 0.5);
+            --success-color: #22c55e;
+            --button-gradient: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+            --button-hover: linear-gradient(135deg, #6d28d9 0%, #5b21b6 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.5;
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 100% 100%, rgba(76, 29, 149, 0.1) 0%, transparent 50%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 480px;
+            /* Mobile focused max-width */
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+        }
+
+        /* Typography */
+        h1,
+        h2,
+        h3 {
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            text-align: center;
+            background: linear-gradient(to right, #fff, #e9d5ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-sm {
+            font-size: 0.875rem;
+        }
+
+        .font-bold {
+            font-weight: 700;
+        }
+
+        .text-accent {
+            color: var(--accent-purple);
+        }
+
+        /* Components */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        .cta-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 1rem;
+            background: var(--button-gradient);
+            color: white;
+            font-weight: 700;
+            font-size: 1.125rem;
+            border-radius: 0.75rem;
+            text-decoration: none;
+            box-shadow: 0 0 20px var(--accent-glow);
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin: 1.5rem 0 0.5rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .cta-button:active {
+            transform: scale(0.98);
+        }
+
+        .cta-button:hover {
+            box-shadow: 0 0 30px var(--accent-glow);
+            background: var(--button-hover);
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.4);
+            }
+
+            70% {
+                box-shadow: 0 0 0 10px rgba(139, 92, 246, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(139, 92, 246, 0);
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(139, 92, 246, 0.1);
+            color: #d8b4fe;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(139, 92, 246, 0.2);
+        }
+
+        .bullets {
+            list-style: none;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .bullets li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        .bullets li svg {
+            color: var(--success-color);
+            margin-right: 0.75rem;
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+        }
+
+        .hero-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent-purple);
+            box-shadow: 0 0 20px var(--accent-glow);
+            margin: 0 auto 1.5rem auto;
+            display: block;
+        }
+
+        .microtext {
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            text-align: center;
+            margin-top: 0.5rem;
+        }
+
+        /* Specific Sections */
+        .mistake-card {
+            background: rgba(239, 68, 68, 0.05);
+            /* Slight red tint for problems */
+            border-left: 3px solid #ef4444;
+            padding: 1rem;
+            margin-bottom: 0.75rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+        }
+
+        .step-list {
+            counter-reset: step;
+            margin-top: 1.5rem;
+        }
+
+        .step-item {
+            position: relative;
+            padding-left: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-item::before {
+            counter-increment: step;
+            content: counter(step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2rem;
+            height: 2rem;
+            background: var(--card-bg);
+            border: 1px solid var(--accent-purple);
+            color: var(--accent-purple);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .step-title {
+            color: white;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .group-benefits {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .benefit-item {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .benefit-icon {
+            margin-right: 0.75rem;
+            font-size: 1.25rem;
+        }
+
+        .faq-item {
+            background: var(--card-bg);
+            border-radius: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .faq-question {
+            padding: 1rem;
+            font-weight: 600;
+            color: #fff;
+            cursor: pointer;
+            display: block;
+            /* For semantic ensuring */
+        }
+
+        .faq-answer {
+            padding: 0 1rem 1rem 1rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 2rem;
+            text-align: center;
+        }
+
+        .secondary-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.875rem;
+            opacity: 0.7;
+            transition: opacity 0.2s;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        .secondary-link:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        section {
+            animation: fadeIn 0.6s ease-out forwards;
+            opacity: 0;
+            /* JS will handle visibility usually, but here simple css animation */
+        }
+
+        section:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        section:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        section:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        section:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        section:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- 1) HERO -->
+        <section style="text-align: center; margin-bottom: 3rem;">
+            <div class="badge">🎭 Tweets de Humor no Celular</div>
+
+            <img src="https://i.ibb.co/LhpR8KW7/Leandro.jpg" alt="Leandro" class="hero-image">
+
+            <h1>Como fazer Reels de humor que prendem atenção <br><span class="text-accent">(mesmo sem saber
+                    editar)</span></h1>
+
+            <p style="margin-top: 1rem; font-size: 1.1rem; color: #d4d4d4;">
+                Você não precisa ser muito criativo. Precisa de estrutura de humor + cortes certos pra aumentar retenção
+                e entrega.
+            </p>
+
+            <ul class="bullets" style="display: inline-block; text-align: left;">
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="3">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    Hook de 1 segundo
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="3">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    Setup + punchline (virada)
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6" stroke="currentColor" stroke-width="3">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    Edição simples no celular (apps grátis)
+                </li>
+            </ul>
+
+            <a href="https://chat.whatsapp.com/EXyeR7znsvwA67URqDw0C8?mode=gi_t" class="cta-button pulse"
+                target="_blank" rel="noopener noreferrer" aria-label="Entrar no Grupo de WhatsApp">
+                ✅ Entrar no Grupo e aprender na prática
+            </a>
+            <p class="microtext">Conteúdo prático + templates. Sem spam.</p>
+        </section>
+
+        <!-- 2) CONSCIENTIZAÇÃO -->
+        <section class="card">
+            <h2>Se seus Reels não passam de poucas views, quase sempre é isso:</h2>
+            <div style="margin-top: 1.5rem;">
+                <div class="mistake-card">🛑 Começo fraco (sem hook)</div>
+                <div class="mistake-card">🛑 Sem virada (sem punchline)</div>
+                <div class="mistake-card">🛑 Sem ritmo (cortes/legendas/pausas erradas)</div>
+            </div>
+            <p class="text-center" style="margin-top: 1rem; color: #fff;">
+                <strong>Humor não é dom. É estrutura repetível.</strong>
+            </p>
+        </section>
+
+        <!-- 3) MÉTODO -->
+        <section style="margin: 3rem 0;">
+            <h2>A estrutura simples que eu uso (e ensino)</h2>
+            <div class="step-list">
+                <div class="step-item">
+                    <span class="step-title">Hook (1s)</span>
+                    <span class="text-sm text-secondary">A primeira frase que para o scroll.</span>
+                </div>
+                <div class="step-item">
+                    <span class="step-title">Setup (2–4s)</span>
+                    <span class="text-sm text-secondary">Prepara o terreno para a piada.</span>
+                </div>
+                <div class="step-item">
+                    <span class="step-title">Punchline</span>
+                    <span class="text-sm text-secondary">A virada inesperada que gera o riso.</span>
+                </div>
+                <div class="step-item">
+                    <span class="step-title">Edição de Retenção</span>
+                    <span class="text-sm text-secondary">Cortes, legenda e ênfase para manter a atenção.</span>
+                </div>
+            </div>
+            <p class="text-center" style="font-style: italic; margin-top: 1rem;">
+                “Quando você acerta isso, o vídeo fica mais assistível e o Instagram entrega mais.”
+            </p>
+        </section>
+
+        <!-- 4) O QUE VOCÊ RECEBE -->
+        <section class="card"
+            style="background: linear-gradient(to bottom right, #121212, #1a1025); border-color: var(--accent-purple);">
+            <h2>Entrando no grupo, você recebe:</h2>
+            <div class="group-benefits">
+                <div class="benefit-item">
+                    <span class="benefit-icon">📝</span>
+                    Templates de roteiros de humor
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✂️</span>
+                    Guia rápido de edição no celular
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">🔊</span>
+                    Sons e ideias pra adaptar
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">✅</span>
+                    Checklist de retenção
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">🔥</span>
+                    Desafios práticos
+                </div>
+            </div>
+
+            <a href="https://chat.whatsapp.com/EXyeR7znsvwA67URqDw0C8?mode=gi_t" class="cta-button" target="_blank"
+                rel="noopener noreferrer" style="margin-top: 2rem;">
+                ✅ Quero entrar no Grupo agora
+            </a>
+        </section>
+
+        <!-- 5) MINI FAQ -->
+        <section style="margin: 3rem 0;">
+            <h2 style="margin-bottom: 2rem;">Perguntas Frequentes</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Preciso aparecer?</div>
+                <div class="faq-answer">Dá pra começar sem mostrar o rosto, usando narração e memes.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Preciso de PC?</div>
+                <div class="faq-answer">Não, você só precisa do seu celular e apps gratuitos.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">E se eu não for engraçado?</div>
+                <div class="faq-answer">Humor tem técnica. Usando estruturas replicáveis, qualquer um consegue.</div>
+            </div>
+        </section>
+
+        <!-- 6) CTA FINAL -->
+        <section style="text-align: center; margin-bottom: 4rem;">
+            <h2>Quer que eu te mostre isso na prática?</h2>
+            <a href="https://chat.whatsapp.com/EXyeR7znsvwA67URqDw0C8?mode=gi_t" class="cta-button pulse cta-large"
+                target="_blank" rel="noopener noreferrer">
+                ✅ Entrar no Grupo do WhatsApp
+            </a>
+
+            <div class="footer">
+                <p style="font-size: 0.8rem; opacity: 0.5;">
+                    &copy; 2024 Leandro Vienna. Todos os direitos reservados.
+                </p>
+                <a href="https://youtube.com/@leandrovienna?si=MEDv4c_9rgNhwma1" class="secondary-link" target="_blank"
+                    rel="noopener noreferrer">
+                    📺 Canal de Entretenimento no YouTube
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        // Simple Event Tracking for Analytics
+        const trackEvent = (eventName, params = {}) => {
+            const eventData = {
+                event: eventName,
+                timestamp: new Date().toISOString(),
+                ...params
+            };
+
+            // 1. Log to console (development/verification)
+            console.log('📝 Track Event:', eventName, eventData);
+
+            // 2. Persist to localStorage (simple persistence)
+            try {
+                const events = JSON.parse(localStorage.getItem('page_events') || '[]');
+                events.push(eventData);
+                localStorage.setItem('page_events', JSON.stringify(events));
+            } catch (e) {
+                console.warn('LocalStorage tracking failed', e);
+            }
+
+            // 3. Placeholder for future pixels (Facebook/Google)
+            // if(window.fbq) fbq('track', eventName, params);
+            // if(window.gtag) gtag('event', eventName, params);
+        };
+
+        // Track Page View
+        document.addEventListener('DOMContentLoaded', () => {
+            trackEvent('page_view', {
+                url: window.location.href,
+                referrer: document.referrer
+            });
+        });
+
+        // Track CTA Clicks
+        const ctaButtons = document.querySelectorAll('a[href*="chat.whatsapp.com"]');
+        ctaButtons.forEach((btn, index) => {
+            btn.addEventListener('click', () => {
+                trackEvent('click_whatsapp_group', {
+                    position: index, // 0 = Hero, 1 = Middle, 2 = Bottom
+                    text: btn.innerText
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
